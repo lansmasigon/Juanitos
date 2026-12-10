@@ -12,8 +12,8 @@ export default function About() {
           </p>
           <div className="mt-[30px] grid max-w-[480px] grid-cols-2 gap-[14px] max-[860px]:max-w-full max-[480px]:gap-[10px]">
             <div className="rounded-[18px] border border-[var(--border-subtle)] bg-[var(--bone-light)] px-5 py-[18px] transition-[border-color,transform] duration-200 hover:translate-y-[-2px] hover:border-[var(--border-brand)] max-[480px]:px-4 max-[480px]:py-[14px]">
-              <b className="block font-[var(--font-display)] text-[30px] font-extrabold leading-[1.05] tracking-[-0.02em] text-[var(--vermilion)] max-[480px]:text-2xl">26 yrs</b>
-              <span className="mt-[5px] block text-[13px] font-medium text-[var(--ink-soft)]">Family-run, since 1998</span>
+              <b className="block font-[var(--font-display)] text-[30px] font-extrabold leading-[1.05] tracking-[-0.02em] text-[var(--vermilion)] max-[480px]:text-2xl">5 yrs</b>
+              <span className="mt-[5px] block text-[13px] font-medium text-[var(--ink-soft)]">Family-run, since 2022</span>
             </div>
             <div className="rounded-[18px] border border-[var(--border-subtle)] bg-[var(--bone-light)] px-5 py-[18px] transition-[border-color,transform] duration-200 hover:translate-y-[-2px] hover:border-[var(--border-brand)] max-[480px]:px-4 max-[480px]:py-[14px]">
               <b className="block font-[var(--font-display)] text-[30px] font-extrabold leading-[1.05] tracking-[-0.02em] text-[var(--vermilion)] max-[480px]:text-2xl">400</b>
@@ -47,7 +47,7 @@ export default function About() {
             <div className="absolute bottom-5 left-5 right-5 z-[2] flex items-center gap-[14px] rounded-[18px] bg-[var(--vermilion)] px-[18px] py-[14px] text-[var(--bone)] shadow-[0_10px_24px_rgba(222,42,9,0.32)]">
               <img src="/assets/logo-mark-bone.png" alt="" aria-hidden="true" className="h-auto w-[34px] shrink-0" />
               <div>
-                <span className="block font-[var(--font-mono)] text-[10px] uppercase tracking-[0.12em] text-[rgba(246,237,232,0.85)]">Est. 1998 · Tangalan, Aklan</span>
+                <span className="block font-[var(--font-mono)] text-[10px] uppercase tracking-[0.12em] text-[rgba(246,237,232,0.85)]">Est. 2022 · Tangalan, Aklan</span>
                 <span className="mt-[1px] block font-[var(--font-display)] text-[16.5px] font-bold text-[var(--bone-light)]">Juanito&apos;s Highland Grounds</span>
               </div>
             </div>

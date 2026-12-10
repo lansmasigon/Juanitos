@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function Hero() {
   const primaryBtnClass =
-    'inline-flex items-center justify-center gap-[9px] rounded-[999px] border-[1.5px] border-[var(--vermilion)] bg-[var(--vermilion)] px-[26px] py-[13px] font-[var(--font-display)] text-[13.5px] font-semibold tracking-[0.01em] text-[var(--bone-light)] shadow-[0_8px_20px_rgba(222,42,9,0.22)] transition-[transform,background,border-color,box-shadow,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-y-[-2px] hover:border-[var(--vermilion-dark)] hover:bg-[var(--vermilion-dark)] hover:shadow-[0_12px_26px_rgba(222,42,9,0.3)] max-[768px]:w-full max-[768px]:px-5 max-[768px]:py-[13px]';
+    'inline-flex items-center justify-center gap-[9px] rounded-[999px] border-[1.5px] border-[var(--vermilion)] bg-[var(--vermilion)] px-[26px] py-[13px] font-[var(--font-display)] text-[13.5px] font-semibold tracking-[0.01em] text-white shadow-[0_8px_20px_rgba(222,42,9,0.22)] transition-[transform,background,border-color,box-shadow,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-y-[-2px] hover:border-[var(--vermilion-dark)] hover:bg-[var(--vermilion-dark)] hover:shadow-[0_12px_26px_rgba(222,42,9,0.3)] max-[768px]:w-full max-[768px]:px-5 max-[768px]:py-[13px]';
   const ghostBtnClass =
     'inline-flex items-center justify-center gap-[9px] rounded-[999px] border-[1.5px] border-[var(--border-strong)] bg-[rgba(255,255,255,0.88)] px-[26px] py-[13px] font-[var(--font-display)] text-[13.5px] font-semibold tracking-[0.01em] text-[var(--ink)] backdrop-blur-[10px] transition-[transform,background,border-color,box-shadow,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-y-[-2px] hover:border-[var(--vermilion)] hover:bg-[var(--white)] hover:text-[var(--vermilion)] hover:shadow-[0_8px_20px_rgba(27,22,20,0.08)] max-[768px]:w-full max-[768px]:px-5 max-[768px]:py-[13px]';
 
@@ -48,7 +48,7 @@ export default function Hero() {
           </div>
 
           <div className="mt-7 flex flex-wrap items-center gap-3 max-[768px]:mt-auto max-[768px]:w-full max-[768px]:flex-col max-[768px]:items-stretch max-[768px]:gap-[10px] max-[768px]:pt-6">
-            <a href="#stay" className={primaryBtnClass}>See Rooms &amp; Rates</a>
+            <a href="#stay" className={primaryBtnClass} style={{ color: 'var(--white)' }}>See Rooms &amp; Rates</a>
             <a href="#dine" className={ghostBtnClass}>
               <span className="inline-flex h-[15px] w-[15px] items-center justify-center text-[var(--vermilion)]" aria-hidden="true">
                 <svg viewBox="0 0 16 16" fill="none" className="h-[15px] w-[15px]">

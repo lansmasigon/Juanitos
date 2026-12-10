@@ -44,7 +44,8 @@ export default function Header({ scrolled, menuOpen, toggleMenu, closeMenu }) {
         <div className="flex items-center gap-3 max-[540px]:gap-[10px]">
           <a
             href="#reach"
-            className="inline-flex items-center justify-center rounded-[999px] border-[1.5px] border-[var(--vermilion)] bg-[var(--vermilion)] px-5 py-[10px] font-[var(--font-display)] text-[13px] font-semibold tracking-[0.01em] text-[var(--bone-light)] shadow-[0_8px_20px_rgba(222,42,9,0.22)] transition-[transform,background,border-color,box-shadow,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-y-[-2px] hover:border-[var(--vermilion-dark)] hover:bg-[var(--vermilion-dark)] hover:shadow-[0_12px_26px_rgba(222,42,9,0.3)] max-[540px]:px-[15px] max-[540px]:py-2 max-[540px]:text-xs"
+            className="inline-flex items-center justify-center rounded-[999px] border-[1.5px] border-[var(--vermilion)] bg-[var(--vermilion)] px-5 py-[10px] font-[var(--font-display)] text-[13px] font-semibold tracking-[0.01em] text-white shadow-[0_8px_20px_rgba(222,42,9,0.22)] transition-[transform,background,border-color,box-shadow,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-y-[-2px] hover:border-[var(--vermilion-dark)] hover:bg-[var(--vermilion-dark)] hover:shadow-[0_12px_26px_rgba(222,42,9,0.3)] max-[540px]:px-[15px] max-[540px]:py-2 max-[540px]:text-xs"
+            style={{ color: 'var(--white)' }}
           >
             Book Now
           </a>
