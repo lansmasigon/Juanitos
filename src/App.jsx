@@ -5,9 +5,10 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Stay from './components/Stay';
-import Dine from './components/Dine';
+import Pool from './components/Pool';
 import Gather from './components/Gather';
 import Guestbook from './components/Guestbook';
+import Location from './components/Location';
 import Reach from './components/Reach';
 import Footer from './components/Footer';
 
@@ -17,6 +18,7 @@ export default function App() {
   const [btnText, setBtnText] = useState('Send Request');
   const [purpose, setPurpose] = useState('Room stay');
   const [notes, setNotes] = useState('');
+  const [selectedRoom, setSelectedRoom] = useState('');
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 40);
@@ -38,8 +40,9 @@ export default function App() {
   const toggleMenu = () => setMenuOpen((prev) => !prev);
   const closeMenu = () => setMenuOpen(false);
 
-  const handleSelectBooking = (selectedPurpose, prefilledNote) => {
+  const handleSelectBooking = (selectedPurpose, prefilledNote, roomName = '') => {
     setPurpose(selectedPurpose);
+    setSelectedRoom(roomName);
     setNotes(prefilledNote);
   };
 
@@ -49,6 +52,7 @@ export default function App() {
     setTimeout(() => {
       setBtnText('Send Request');
       setPurpose('Room stay');
+      setSelectedRoom('');
       setNotes('');
       e.target.reset();
     }, 2200);
@@ -70,9 +74,10 @@ export default function App() {
       <main style={{ position: 'relative' }}>
         <About />
         <Stay onSelectBooking={handleSelectBooking} />
-        <Dine onSelectBooking={handleSelectBooking} />
+        <Pool onSelectBooking={handleSelectBooking} />
         <Gather />
         <Guestbook />
+        <Location />
         <Reach
           handleFormSubmit={handleFormSubmit}
           btnText={btnText}
@@ -80,6 +85,7 @@ export default function App() {
           setPurpose={setPurpose}
           notes={notes}
           setNotes={setNotes}
+          selectedRoom={selectedRoom}
         />
       </main>
 

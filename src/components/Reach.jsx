@@ -7,6 +7,7 @@ export default function Reach({
   setPurpose,
   notes,
   setNotes,
+  selectedRoom,
 }) {
   const primaryBtnClass =
     'inline-flex w-full items-center justify-center gap-[9px] rounded-[999px] border-[1.5px] border-[var(--vermilion)] bg-[var(--vermilion)] px-6 py-[11px] font-[var(--font-display)] text-[13px] font-semibold tracking-[0.01em] text-white shadow-[0_8px_20px_rgba(222,42,9,0.22)] transition-[transform,background,border-color,box-shadow,color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-y-[-2px] hover:border-[var(--vermilion-dark)] hover:bg-[var(--vermilion-dark)] hover:shadow-[0_12px_26px_rgba(222,42,9,0.3)]';
@@ -118,7 +119,11 @@ export default function Reach({
                   rows="3"
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
-                  placeholder="Guest count, room type, hall preference..."
+                  placeholder={
+                    selectedRoom
+                      ? `Interested in ${selectedRoom} — add guest count, check-in details...`
+                      : 'Guest count, room type, hall preference...'
+                  }
                   className="w-full rounded-[12px] border-[1.5px] border-[var(--border-subtle)] bg-[var(--bone-light)] px-[12px] py-[9px] text-[13px] text-[var(--ink)] transition-[border-color,background,box-shadow] duration-200 focus:border-[var(--vermilion)] focus:bg-[var(--white)] focus:shadow-[0_0_0_3px_var(--vermilion-tint)] focus:outline-none"
                 ></textarea>
               </div>
